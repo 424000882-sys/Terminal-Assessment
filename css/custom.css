@@ -1,0 +1,272 @@
+:root {
+    --bg-matte-black: #0b0b0d;
+    --bg-surface-panel: #121215;
+    --border-grid-line: #222227;
+    --text-bright-light: #f1f1f4;
+    --text-muted-gray: #8a8a93;
+    --accent-neon-cyan: #00ffcc;
+}
+
+body {
+    background-color: var(--bg-matte-black);
+    color: var(--text-bright-light);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.main-navbar {
+    background-color: rgba(11, 11, 13, 0.95);
+    border-bottom: 1px solid var(--border-grid-line);
+    padding: 20px 0;
+}
+
+.unique-logo {
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--text-bright-light) !important;
+    text-decoration: none;
+}
+
+.tech-nav-links .nav-link {
+    color: var(--text-muted-gray);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 8px 20px !important;
+    transition: color 0.2s ease;
+}
+
+.tech-nav-links .nav-link:hover, .tech-nav-links .nav-link.active {
+    color: var(--text-bright-light) !important;
+}
+
+.technical-toggler {
+    border-color: var(--border-grid-line) !important;
+}
+
+.technical-toggler .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+.page-main-spacing {
+    padding-top: 140px;
+    padding-bottom: 60px;
+}
+
+.tech-badge {
+    color: var(--accent-neon-cyan);
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: inline-block;
+    border: 1px solid var(--border-grid-line);
+    padding: 6px 14px;
+    background-color: var(--bg-matte-black);
+}
+
+.border-left-indicator {
+    border-left: 2px solid var(--accent-neon-cyan);
+    padding-left: 20px;
+}
+
+.framework-headline {
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.section-desc-tag {
+    color: var(--text-muted-gray);
+    margin-top: 4px;
+    font-size: 0.95rem;
+    font-weight: 300;
+}
+
+.secure-form-card {
+    background-color: var(--bg-surface-panel);
+    border: 1px solid var(--border-grid-line);
+    padding: 40px;
+}
+
+.form-card-header-block h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.form-card-header-block p {
+    color: var(--text-muted-gray);
+    font-size: 0.9rem;
+    margin-top: 4px;
+    font-weight: 300;
+}
+
+.border-bottom-grid {
+    border-bottom: 1px solid var(--border-grid-line);
+}
+
+.tech-label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: var(--text-bright-light);
+}
+
+.luxury-input, .luxury-textarea {
+    background-color: var(--bg-matte-black) !important;
+    border: 1px solid var(--border-grid-line) !important;
+    color: var(--text-bright-light) !important;
+    border-radius: 0 !important;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+}
+
+.luxury-input:focus, .luxury-textarea:focus {
+    box-shadow: none !important;
+    border-color: var(--text-muted-gray) !important;
+}
+
+select.luxury-input {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%238a8a93' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e") !important;
+}
+
+.text-danger-accent {
+    color: #ff5555 !important;
+    font-size: 0.75rem;
+    margin-top: 6px;
+}
+
+.btn-submit-payload {
+    background-color: var(--text-bright-light);
+    color: var(--bg-matte-black);
+    border: none;
+    border-radius: 0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: opacity 0.2s ease;
+}
+
+.btn-submit-payload:hover {
+    opacity: 0.9;
+}
+
+.dynamic-append-card {
+    background-color: var(--bg-matte-black);
+    border: 1px solid var(--border-grid-line);
+    padding: 25px;
+    transition: opacity 0.25s ease, border-color 0.25s ease;
+}
+
+.dynamic-append-card:hover {
+    border-color: var(--text-muted-gray);
+}
+
+.dynamic-append-card.dimmed-completed {
+    opacity: 0.4;
+}
+
+.dynamic-append-card.dimmed-completed h4 {
+    text-decoration: line-through;
+}
+
+.card-num-node {
+    font-size: 0.75rem;
+    color: var(--accent-neon-cyan);
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.btn-action-trigger {
+    background-color: transparent;
+    color: var(--text-muted-gray);
+    border: 1px solid var(--border-grid-line);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    padding: 6px 12px;
+    transition: all 0.2s ease;
+}
+
+.btn-action-trigger:hover {
+    color: var(--text-bright-light);
+    background-color: var(--border-grid-line);
+}
+
+.btn-action-trigger.delete-node:hover {
+    background-color: #ff5555;
+    border-color: #ff5555;
+    color: var(--text-bright-light);
+}
+
+.luxury-modal-box {
+    background-color: var(--bg-surface-panel) !important;
+    border: 1px solid var(--border-grid-line) !important;
+    border-radius: 0 !important;
+    padding: 15px;
+}
+
+.luxury-modal-header, .luxury-modal-footer {
+    border: none !important;
+}
+
+.luxury-modal-header {
+    border-bottom: 1px solid var(--border-grid-line) !important;
+}
+
+.luxury-modal-title {
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.luxury-modal-body p {
+    font-size: 0.9rem;
+    font-weight: 300;
+    line-height: 1.6;
+}
+
+.text-cyan-accent {
+    color: var(--accent-neon-cyan) !important;
+}
+
+.btn-close-trigger {
+    background-color: transparent;
+    border: 1px solid var(--border-grid-line);
+    color: var(--text-bright-light);
+    border-radius: 0;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 10px 24px;
+    transition: all 0.2s ease;
+}
+
+.btn-close-trigger:hover {
+    background-color: var(--text-bright-light);
+    color: var(--bg-matte-black);
+}
+
+.system-footer {
+    border-top: 1px solid var(--border-grid-line);
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+.system-footer p {
+    color: #44444a;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+@media (max-width: 991px) {
+    .page-main-spacing {
+        padding-top: 120px;
+    }
+    .secure-form-card {
+        padding: 30px;
+    }
+}
